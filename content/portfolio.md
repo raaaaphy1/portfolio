@@ -1,14 +1,10 @@
 # Portfolio de compétences
 
-**Orientation :**
-
-[Lien de l'arbre des connaissances](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/) *(filtre sur ton orientation)*
+**Orientation :** Géographie
 
 ---
 
 ## 1. Cinq compétences que je reconnais avoir travaillées
-
-*Celles que tu reconnais, pas celles que tu devrais avoir. La référence suffit, par ex. TELEDE-3, avec trois mots d'intitulé.*
 
 1. AMENTERR-3 : projet d'aménagement du territoire.
 2. GEOGECON-3 : économies mondiales selon le territoire. 
@@ -20,14 +16,12 @@
 
 ## 2. Trois de ces cinq, avec leur preuve
 
-*Une ligne par preuve. La dernière colonne est la plus importante : peux-tu rouvrir cette preuve en deux minutes ?*
-
 | Compétence (réf. + intitulé) | La preuve (quoi, quand, sous quelle forme) | Ce que j'ai décidé (un choix, et pourquoi) | Écrit, audio, images, etc. (où la retrouver, ou perdue) | 
 |---|---|---|---|
-| Compétence 1 |  |  |  |
-| Compétence 2  |  |  |  |
-|  Compétence 3 |  |  |  |
-|  Compétence 4 (hors cursus) |  |  |  |
+| AMENTERR-3 : section 1, point 1 | Présentation et rendu d'un PowerPoint pour un projet fictif de densification douce dans la commune de Lonay (2026) | Le choix du projet était de privilégier une densification douce et sans dénaturation du paysage lémanique pour correspondre aux besoins de logements dans la région lausannoise tout en préservant le paysage initial autour du lac | Ecrit et présentation à Géopolis, non disponible en ligne car document privé |
+| GESTEAU-3 : section 1, point 4 | Examen oral concernant les questions liées à la gestion et à la logistique de l'apport et l'usage de l'eau dans les alpages par le prof. Emmanuel Reynard (2026) | J'ai décidé de parler de la difficulté d'apporter de l'eau potable en alpage et des différents moyens de l'acheminer. Car c'est une limite importante pour comprendre le fonctionnement général de cette thématique | non disponible en ligne, PV de notes privé |
+| METHENQUANAL-1 : section 1, point 5 | Elaboration d'un questionnaire sur les animaux mal aimés de la ville (2026) | Nous avons choisi de parler du pigeon dans la ville de Lausanne car le sujet nous était familier (nous vivons et voyons les pigeons de Lausanne quotidiennement) et qu'il est assez populaire auprès de la population ; si nous avions du faire passer le questionnaires, nous aurions eu des avis intéressants sur le sujet | questionnaire privé établi dans le cadre du cours |
+|  |  |  |  |
 ---
 
 *Arbre des connaissances, état au 21 octobre 2026 · [gse-sondage.unil.ch/quiz-rentree-fgse/arbre/](https://gse-sondage.unil.ch/quiz-rentree-fgse/arbre/)*
