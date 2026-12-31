@@ -20,9 +20,11 @@ Le site est fourni par le corps d'enseignant.e.s du cours de Géoinformatique II
 Les données du projet (GeoPackage `data/projet.gpkg`, rasters GeoTIFF à 25 m, projet QGIS) sont dans l'archive `sudan_raphael_projet.zip`, dont le lien figure en tête du notebook et dans la section 4 du rapport.
 
 Pour exécuter le notebook :
-
+- Sur ordinateur : 
 1. Télécharger et décompresser `sudan_raphael_projet.zip`.
 2. Placer `mon_projet.ipynb` dans le dossier obtenu, à côté du dossier `data/`.
 3. Lancer *Redémarrer et tout exécuter*. La première cellule de code installe les versions des bibliothèques utilisées ; si l'environnement demande de redémarrer, accepter puis tout relancer.
+- Sur Colab :
+1. Cliquer sur le bouton *Colab* dans le notebook. Les données vont se télécharger automatiquement depuis le `content/releases`. 
 
 Données sources : swisstopo (swissBOUNDARIES3D, swissTLM3D, swissALTI3D), OFS (STATPOP 2023), © contributeurs OpenStreetMap. Système de coordonnées : MN95 (EPSG:2056).
