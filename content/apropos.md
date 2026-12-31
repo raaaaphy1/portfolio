@@ -3,7 +3,7 @@
 ```{image} ./img/ma_photo.jpg
 :alt: Photo de profil
 :class: bg-primary mb-1
-:width: 200px
+:width: 2000px
 :align: left
 ```
 \
