@@ -7,4 +7,4 @@
 :align: left
 ```
 \
-Je suis étudiant(e) en bachelor en **Géographie en 3ème année** à l'**UNIL**, avec un intérêt particulier pour **la musique expérimentale et le cinéma**.
+Je suis étudiant en bachelor en **Géographie en 3ème année** à l'**UNIL**, avec un intérêt particulier pour **la musique expérimentale et le cinéma**.
