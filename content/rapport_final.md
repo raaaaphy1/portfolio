@@ -95,7 +95,7 @@ Les bases hors zone ne sont pas prises en compte, ce qui surestime le temps en b
 
 ## 4. Données et métadonnées
 
-Les données du projet, `sudan_raphael_projet.zip` (42 Mo), sont disponibles ici : [télécharger sur OneDrive (UNIL)](https://unils-my.sharepoint.com/:u:/r/personal/raphael_sudan_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fraphael%5Fsudan%5Funil%5Fch%2FDocuments%2Fsudan%5Fraphael%5Fprojet%2Ezip&parent=%2Fpersonal%2Fraphael%5Fsudan%5Funil%5Fch%2FDocuments&share=cQoWWTwfoy%2DxTI%2DrOQx3hH2jEgUDgkVOmhSbSvuKkdGUzPDzpA). Le zip contient le GeoPackage `data/projet.gpkg` (couches `source_`, `temp_`, `input_` et `results_`), les rasters GeoTIFF et le projet QGIS. Le notebook maître (page *Projet final*) fixe les versions des bibliothèques dans sa première cellule et décrit chaque couche (géométrie, nombre d'entités, champs, unités) dans sa section 9 ; licences : OGD pour swisstopo et l'OFS, ODbL pour 
+Les données du projet, `sudan_raphael_projet.zip` (42 Mo), sont disponibles ici : [télécharger sur OneDrive (UNIL)](https://unils-my.sharepoint.com/:u:/r/personal/raphael_sudan_unil_ch/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fraphael%5Fsudan%5Funil%5Fch%2FDocuments%2Fsudan%5Fraphael%5Fprojet%2Ezip&parent=%2Fpersonal%2Fraphael%5Fsudan%5Funil%5Fch%2FDocuments&share=cQoWWTwfoy%2DxTI%2DrOQx3hH2jEgUDgkVOmhSbSvuKkdGUzPDzpA). Le zip contient le GeoPackage `data/projet.gpkg` (couches `source_`, `temp_`, `input_` et `results_`), les rasters GeoTIFF et le projet QGIS. Le notebook maître (page *Mon projet*) fixe les versions des bibliothèques dans sa première cellule et décrit chaque couche (géométrie, nombre d'entités, champs, unités) dans sa section 9 ; licences : OGD pour swisstopo et l'OFS, ODbL pour 
 OpenStreetMap.
 
 ## 5. Notice sur l'IA
