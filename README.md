@@ -1,8 +1,8 @@
-# Portfolio et projet de Géoinformatique II – Raphaël Sudan
+# README
 
 Site : https://raaaaphy1.github.io/portfolio/
 
-Ce fichier **README** contient mon portfolio et mon projet individuel de Géoinformatique II (UNIL, 2026) : **l'accessibilité des 14 bases de Secours Sud fribourgeois** (Gruyère, Glâne, Veveyse). Le projet modélise le temps d'accès routier aux bases sur une grille d'hexagones habités de 500 m, et cartographie les secteurs plus lents que ce que la distance, le relief, la densité routière et la population laissent attendre.
+Ce fichier contient le lien vers le *Github pages* de mon portfolio et mon projet individuel de Géoinformatique II (UNIL, 2026), intitulé **l'accessibilité des 14 bases de Secours Sud fribourgeois** (Gruyère, Glâne, Veveyse). Le projet modélise le temps d'accès routier aux bases sur une grille d'hexagones habités de 500 m, et cartographie les secteurs plus lents que ce que la distance, le relief, la densité routière et la population laissent attendre.
 
 ## Contenu du site
 
@@ -25,6 +25,6 @@ Pour exécuter le notebook :
 2. Placer `mon_projet.ipynb` dans le dossier obtenu, à côté du dossier `data/`.
 3. Lancer *Redémarrer et tout exécuter*. La première cellule de code installe les versions des bibliothèques utilisées ; si l'environnement demande de redémarrer, accepter puis tout relancer.
 - Sur Colab :
-1. Cliquer sur le bouton *Colab* dans le notebook. Les données vont se télécharger automatiquement depuis le `content/releases`. 
+1. Cliquer sur le bouton *Colab* dans le notebook. Les données vont se télécharger automatiquement depuis la release GitHub `v1.0` du dépôt. 
 
 Données sources : swisstopo (swissBOUNDARIES3D, swissTLM3D, swissALTI3D), OFS (STATPOP 2023), © contributeurs OpenStreetMap. Système de coordonnées : MN95 (EPSG:2056).
