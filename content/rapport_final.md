@@ -100,7 +100,7 @@ OpenStreetMap.
 
 ## 5. Notice sur l'IA
 
-J'ai utilisé l'IA Claude (Anthropic) tout au long de ce travail. J'ai fait moi-même le choix du sujet, la recherche et la préparation des données, la construction initiale du projet dans QGIS et la mise en page de la carte, ainsi que les choix d'analyse. L'IA m'a aidé à écrire et déboguer les scripts (temps d'accès, distance, régression). Elle a écrit l'essentiel du code du notebook maître, notamment la reconstruction de la chaîne de pré-traitement en Python et le bouton *Open in Colab*. Elle a aussi rédigé une première version du rapport et le schéma de l'annexe à partir de mes résultats. J'ai vérifié, testé, modifié, relu et compris l'ensemble avant de le soumettre. 
+J'ai utilisé l'IA Claude (Anthropic) au long de ce travail. L'IA m'a aidé à écrire et déboguer les scripts (temps d'accès, distance, régression). Elle a écrit l'essentiel du code du notebook maître, notamment la reconstruction de la chaîne de pré-traitement en Python et le bouton *Open in Colab* (ajout personnel non demandé dans le cadre de ce travail). Elle a aussi rédigé une première version du rapport et le schéma de l'annexe à partir de mes résultats. J'ai vérifié, testé, modifié, relu et compris l'ensemble avant de le soumettre. 
 
 ## Annexe : schéma de la chaîne de pré-traitement
 
